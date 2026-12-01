@@ -2,7 +2,9 @@ import numpy as np
 import struct
 import re
 import hashlib
-D = '/tmp/odm/print/'
+import sys
+# Usage: python3 eyes.py <print_dir>  (was hard-coded '/tmp/odm/print/', wiped in resets)
+D = sys.argv[1].rstrip('/') + '/'
 
 def load(name):
     b = open(D + name + '.stl', 'rb').read()

@@ -5,7 +5,9 @@ import re
 import struct
 import os
 import numpy as np
-D = '/tmp/odm/mini_bdx/robots/open_duck_mini_v2/'
+import sys
+# Usage: python3 boardid.py <robot_dir>  (was hard-coded '/tmp/odm/mini_bdx/robots/open_duck_mini_v2/', wiped in resets)
+D = sys.argv[1].rstrip('/') + '/'
 
 def load(f):
     b = open(f, 'rb').read()

@@ -1,0 +1,57 @@
+== tool mesh references
+  boardid.py: paths ['/tmp/odm/mini_bdx/robots/open_duck_mini_v2/', 'print'] | stl names []
+  eyefit3.py: paths ['print', 'quack-sim'] | stl names []
+  eyefit3b.py: paths ['print'] | stl names []
+  eyeparts.py: paths ['print', 'print_dir'] | stl names ['bulb', 'left_eye', 'right_eye']
+  eyerow.py: paths ['print', 'print/head.stl', 'print/left_eye.stl', 'printed', 'woz/eyefit/printfit2.log'] | stl names []
+  eyes.py: paths ['/tmp/odm/print/', 'print', 'print_dir'] | stl names ['left_eye', 'right_eye']
+  hatfit.py: paths ['/tmp/odm/mini_bdx/robots/open_duck_mini_v2/', 'footprint', 'print'] | stl names ['head', 'head_bot_sheet', 'head_roll_mount']
+  headopts.py: paths ['print'] | stl names []
+  headrow.py: paths ['print'] | stl names []
+  ledfit.py: paths ['print', 'print/', 'print/head.stl', 'print/left_eye.stl', 'print_dir'] | stl names ['head', 'left_eye', 'right_eye']
+  meshcmp.py: paths ['mini_bdx', 'odm', 'playground', 'print', 'print-head', 'print/', 'print_dir', 'quack-sim'] | stl names ['bulb', 'head', 'left_eye', 'right_eye']
+  micport.py: paths ['print'] | stl names []
+  printfit2.py: paths ['playground', 'playground_head_stl', 'print', 'print/head.stl', 'print_dir', 'printfit2.py'] | stl names ['bulb', 'head', 'left_eye', 'right_eye']
+  projbez.py: paths ['odm_robot_dir', 'print', 'print/', 'print/head.stl', 'print_dir'] | stl names ['left_eye', 'right_eye']
+  projclear.py: paths ['print'] | stl names ['head']
+  rimfit.py: paths ['print', 'quack-sim'] | stl names ['head']
+  stlmass.py: paths ['print', 'printed-part'] | stl names []
+  stlvol.py: paths ['print', 'printed-part'] | stl names []
+  trunkbox.py: paths ['print'] | stl names []
+== same-name STLs: volume cm3 sim / print, sorted extents mm
+  battery_pack_lid.stl               23.640 /   23.640 (d +0.000) [7.5, 51.4, 86.4] / [7.5, 51.4, 86.4]
+  body_back.stl                     105.524 /  105.526 (d +0.001) [40.0, 110.0, 125.0] / [40.0, 110.0, 125.0]
+  body_front.stl                    142.636 /  142.637 (d +0.001) [10.0, 110.0, 143.0] / [10.0, 110.0, 143.0]
+  body_middle_bottom.stl            147.493 /  147.494 (d +0.000) [86.23, 110.0, 150.0] / [86.22, 110.0, 150.0]
+  body_middle_top.stl                76.260 /   76.260 (d -0.001) [56.78, 110.0, 150.0] / [56.78, 110.0, 150.0]
+  foot_bottom_pla.stl                15.884 /   15.885 (d +0.000) [8.0, 27.7, 92.97] / [8.0, 27.7, 92.97]
+  foot_bottom_tpu.stl                23.599 /   23.598 (d -0.002) [8.0, 40.73, 101.93] / [8.0, 40.73, 101.93]
+  foot_side.stl                      21.450 /   21.449 (d -0.001) [12.0, 46.0, 103.46] / [12.0, 45.99, 103.46]
+  foot_top.stl                       39.655 /   39.653 (d -0.002) [34.9, 46.0, 103.47] / [34.9, 45.99, 103.47]
+  head.stl                          217.230 /  229.350 (d +12.121) [59.4, 197.32, 199.83] / [59.4, 197.32, 199.85]  <-- DIFFERS
+  head_bot_sheet.stl                 65.890 /   65.907 (d +0.017) [3.0, 191.61, 193.8] / [3.0, 191.61, 193.8]
+  head_pitch_to_yaw.stl              13.549 /   13.548 (d -0.001) [31.99, 44.9, 72.0] / [31.99, 44.9, 72.0]
+  head_roll_mount.stl                13.368 /   13.368 (d -0.000) [15.1, 40.0, 64.74] / [15.1, 40.0, 64.72]
+  head_yaw_to_roll.stl               29.432 /   29.422 (d -0.010) [42.2, 79.98, 87.95] / [42.2, 79.96, 87.95]
+  left_antenna_holder.stl             2.936 /    2.934 (d -0.001) [20.01, 26.9, 41.71] / [20.01, 26.9, 41.7]
+  left_cache.stl                     64.614 /   64.609 (d -0.005) [40.0, 89.97, 152.61] / [40.0, 89.97, 152.61]
+  left_roll_to_pitch.stl             29.384 /   29.635 (d +0.252) [30.72, 46.9, 86.07] / [30.72, 46.9, 86.06]  <-- DIFFERS
+  leg_spacer.stl                      7.051 /    7.051 (d -0.000) [10.0, 28.07, 36.9] / [10.0, 28.07, 36.9]
+  neck_left_sheet.stl                 8.060 /    8.060 (d +0.000) [7.05, 30.72, 57.99] / [7.05, 30.72, 57.98]
+  neck_right_sheet.stl                6.162 /    6.162 (d +0.000) [5.85, 30.72, 57.99] / [5.85, 30.72, 57.98]
+  right_antenna_holder.stl            2.936 /    2.934 (d -0.001) [20.01, 26.9, 41.71] / [20.01, 26.9, 41.7]
+  right_cache.stl                    64.614 /   64.609 (d -0.005) [40.0, 89.97, 152.61] / [40.0, 89.97, 152.61]
+  right_roll_to_pitch.stl            29.384 /   29.635 (d +0.252) [30.72, 46.9, 86.07] / [30.72, 46.9, 86.06]  <-- DIFFERS
+  roll_motor_bottom.stl               8.497 /    8.495 (d -0.002) [30.74, 31.41, 32.0] / [30.74, 31.41, 32.0]
+  roll_motor_top.stl                  9.175 /    9.175 (d +0.000) [20.01, 28.72, 38.0] / [20.01, 28.72, 38.0]
+  trunk_bottom.stl                   82.559 /   82.562 (d +0.003) [54.36, 73.68, 108.0] / [54.36, 73.68, 107.97]
+  trunk_top.stl                     144.677 /  144.679 (d +0.002) [41.0, 100.72, 125.47] / [41.0, 100.72, 125.47]
+== print head shell within r<16 of each eye axis, z -56..+100 (ha frame)
+  sim y+40: nearest r 13.33 at z 96.8; first z with r<16: 89.0
+  sim y-40: nearest r 13.33 at z 96.8; first z with r<16: 89.0
+  print y+40: nearest r 10.88 at z 96.7; first z with r<16: 89.0
+  print y-40: nearest r 10.89 at z 96.8; first z with r<16: 88.9
+== upstream eye parts in ha frame (print STLs are already placed in the head print frame)
+  left_eye: vol 1.428 cm3 solid-PLA 1.77 g, centroid [10.35, 40.0, -61.05], z -63.35..-59.05
+  right_eye: vol 4.629 cm3 solid-PLA 5.74 g, centroid [10.35, -40.0, -62.06], z -67.45..-59.05
+  bulb: vol 1.695 cm3 solid-PLA 2.10 g, centroid [10.35, -40.0, -55.08], z -56.05..-54.05

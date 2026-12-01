@@ -1,7 +1,9 @@
 import numpy as np
 import struct
 import re
-D = '/tmp/odm/mini_bdx/robots/open_duck_mini_v2/'
+import sys
+# Usage: python3 hatfit.py <robot_dir>  (was hard-coded '/tmp/odm/mini_bdx/robots/open_duck_mini_v2/', wiped in resets)
+D = sys.argv[1].rstrip('/') + '/'
 
 def load(name):
     b = open(D + name + '.stl', 'rb').read()
