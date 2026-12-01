@@ -160,7 +160,7 @@ Point-mass deltas on the trained head (Playground `head_assembly` @ f698836 = b9
 
 ### Sources (reproducible from git)
 
-Every geometry constant in the eye-light rows comes from a script in `hardware/tools/`, with its output in `hardware/tools/logs/`. Inputs: upstream Open_Duck_Mini **b23317a**, `R=<odm>/mini_bdx/robots/open_duck_mini_v2`, `P=<odm>/print`; Playground **b9be205** `G=<playground>/playground/open_duck_mini_v2/xmls/assets/head.stl`. Rows: `python3 eyerow.py` (no inputs).
+Every geometry constant in the eye-light rows comes from a script in `hardware/tools/`, with its output in `hardware/tools/logs/`; all logs re-generated and checked identical in numbers on 2026-12-01. Scripts are `ruff format` (line length 120) clean; formatting changed no output. Inputs: upstream Open_Duck_Mini **b23317a**, `R=<odm>/mini_bdx/robots/open_duck_mini_v2`, `P=<odm>/print`; Playground **b9be205** `G=<playground>/playground/open_duck_mini_v2/xmls/assets/head.stl`. Rows: `python3 eyerow.py` (no inputs).
 
 | Constant | Value | Script (run from `hardware/tools/`) | Log |
 |---|---|---|---|
@@ -170,8 +170,8 @@ Every geometry constant in the eye-light rows comes from a script in `hardware/t
 | Cut #1 z, bulb z | Z_EYE −62.51 (mass-weighted), Z_BULB −55.08 | `eyerow.py:12` | from `meshcmp.log` |
 | Counterbore ledge (disc rear) | left −59.80, right −63.65 | `printfit2.py` radial profile, 0.25 mm bins | `printfit2.log` l.35–38; `eyerow.py:15` |
 | LED tip depth, mount fit | left −49.25, right −53.10; no clash in z −56…−40 | `ledfit.py $R $P` | `ledfit.log`; `eyerow.py:13` |
-| Eye-axis clearances | per part, z bands | `eyefit3.py $R`, `eyefit3b.py $R` | `eyefit3.log` |
-| Upstream eye-part profiles | extents, radial profile | `eyeparts.py $P` | (stdout only) |
+| Eye-axis clearances | per part, z bands | `eyefit3.py $R`, `eyefit3b.py $R` | `eyefit3.log`, `eyefit3b.log` |
+| Upstream eye-part profiles | extents, radial profile | `eyeparts.py $P` | `eyeparts.log` |
 | Projector tube vs print head + bezels | 16.05 mm min, bezel 53.45 mm, HAL clamp box | `projbez.py $R $P` | `projbez.log` |
 
 UNVERIFIED as before: LED + wire 0.3 g, PETG/PMMA densities, tube mass (upper bound). projbez re-runs all vertices only for nodes under 14 mm, so its 16.05 mm is an every-7th-vertex figure.
