@@ -1,12 +1,12 @@
 """Hole-edge and radial sweep on top of eyefit3.py (Woz 2026-11-24). Usage: python3 eyefit3b.py <robot_dir>"""
 
-import os
+import sys
 
 import numpy as np
 
-_ns = {}
-exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "eyefit3.py")).read().split("bands = [")[0], _ns)
-parts = _ns["parts"]
+from eyefit3 import load_parts
+
+parts = load_parts(sys.argv[1])
 
 allP = np.vstack([P for _, P in parts])
 labs = np.concatenate([[lab] * len(P) for lab, P in parts])
