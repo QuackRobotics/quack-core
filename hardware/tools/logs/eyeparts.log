@@ -1,0 +1,4 @@
+files: ['bulb.stl', 'left_eye.stl', 'right_eye.stl']
+bulb: extents [ 2. 35. 35.] thin axis 0 watertight True vol 1.695 cm3 -> 2.10 g PLA | radial r min 4.05 max 20.42 about bbox centre
+left_eye: extents [ 4.3 35.  35. ] thin axis 0 watertight True vol 1.428 cm3 -> 1.77 g PLA | radial r min 12.50 max 20.17 about bbox centre
+right_eye: extents [ 8.4 40.  40. ] thin axis 0 watertight True vol 4.629 cm3 -> 5.74 g PLA | radial r min 12.50 max 22.50 about bbox centre

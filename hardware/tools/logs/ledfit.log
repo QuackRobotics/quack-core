@@ -1,0 +1,25 @@
+== y+40: disc rear -59.8, tip -49.25, gap 10.55, flange base -41.65, epoxy -40.15
+  disc rear..tip (light path): min r 12.48 @ (22.7,38.0,-57.8) print/head
+  LED body+flange: min r 25.00 @ (10.3,65.0,-45.6) print/head
+  epoxy: min r 25.83 @ (9.3,65.8,-41.6) print/head
+  leads/wire exit 8 mm: min r 15.27 @ (22.9,31.4,-34.0) head_assembly/head_roll_mount
+  window z -56..-40: min r 12.48 @ (5.0,28.7,-56.0) print/head
+  r<3.0: first material behind wall inner face at z 125.6
+  r<6.0: first material behind wall inner face at z 119.1
+  r<9.0: first material behind wall inner face at z 92.7
+  r<12.5: first material behind wall inner face at z -56.0
+  r<13.7: first material behind wall inner face at z -56.0
+  r<16.0: first material behind wall inner face at z -56.0
+== y-40: disc rear -63.65, tip -53.1, gap 10.55, flange base -45.50, epoxy -44.00
+  disc rear..tip (light path): min r 12.48 @ (22.7,-42.0,-57.5) print/head
+  LED body+flange: min r 25.00 @ (10.3,-65.0,-47.0) print/head
+  epoxy: min r 25.00 @ (10.3,-65.0,-44.5) print/head
+  leads/wire exit 8 mm: min r 15.58 @ (22.9,-30.8,-36.1) head_assembly/head_roll_mount
+  window z -56..-40: min r 12.48 @ (-1.7,-43.4,-56.0) print/head
+  r<3.0: first material behind wall inner face at z 125.6
+  r<6.0: first material behind wall inner face at z 119.1
+  r<9.0: first material behind wall inner face at z 92.8
+  r<12.5: first material behind wall inner face at z -56.0
+  r<13.7: first material behind wall inner face at z -56.0
+  r<16.0: first material behind wall inner face at z -56.0
+mount z offset L-R: 3.85 mm; axes 80 mm apart in y

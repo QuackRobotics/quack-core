@@ -1,0 +1,41 @@
+== eye y=+40, axis x=10.34
+  head_assembly/head_bot_sheet | disc rear .. tip(min): 26.7 @(-16.4,40.0,-55.7); LED tip window: 26.7 @(-16.4,40.0,-45.8); LED body+flange: 26.7 @(-16.4,40.0,-38.0); epoxy meniscus: 26.7 @(-16.4,40.0,-36.2); leads/solder/wire exit: 26.7 @(-16.4,40.0,-33.9)
+  head_assembly/head | front wall: 10.0 @(0.4,40.4,-58.8); disc rear .. tip(min): 10.0 @(0.4,40.4,-56.1); LED tip window: 25.0 @(10.3,65.0,-45.4); LED body+flange: 21.4 @(29.9,31.5,-36.7); epoxy meniscus: 21.1 @(29.9,32.2,-35.3); leads/solder/wire exit: 21.0 @(29.9,32.4,-34.0)
+  head_assembly/head_roll_mount | LED body+flange: 15.8 @(22.9,30.4,-36.6); epoxy meniscus: 15.4 @(22.9,31.2,-35.3); leads/solder/wire exit: 15.3 @(22.9,31.4,-34.0)
+  head_assembly/board | LED body+flange: 76.8 @(30.5,-34.1,-36.7); epoxy meniscus: 76.7 @(30.5,-34.0,-36.0); leads/solder/wire exit: 76.7 @(30.5,-34.0,-29.0)
+  head_assembly/wj-wk00-0124bottomcase_45 | LED body+flange: 32.2 @(19.8,9.2,-36.7); epoxy meniscus: 31.7 @(18.2,9.2,-35.3); leads/solder/wire exit: 27.6 @(10.3,12.4,-31.5)
+  head_assembly/passive_palonier | LED body+flange: 31.3 @(2.6,9.6,-36.9); epoxy meniscus: 31.3 @(2.6,9.6,-35.2); leads/solder/wire exit: 31.3 @(2.6,9.6,-34.8)
+  free length r<3.0: first obstacle behind z -56.1 at z = 125.7
+  free length r<6.0: first obstacle behind z -56.1 at z = 125.3
+  free length r<9.0: first obstacle behind z -56.1 at z = 92.7
+  free length r<12.5: first obstacle behind z -56.1 at z = -56.1
+  free length r<14.0: first obstacle behind z -56.1 at z = -56.1
+== eye y=-40, axis x=10.34
+  head_assembly/head_bot_sheet | disc rear .. tip(min): 26.7 @(-16.4,-40.0,-49.0); LED tip window: 26.7 @(-16.4,-40.0,-45.9); LED body+flange: 26.7 @(-16.4,-40.0,-38.6); epoxy meniscus: 26.7 @(-16.4,-40.0,-36.0); leads/solder/wire exit: 26.7 @(-16.4,-40.0,-34.7)
+  head_assembly/head | front wall: 12.5 @(-2.1,-39.5,-57.0); disc rear .. tip(min): 12.5 @(-2.1,-40.4,-56.1); LED tip window: 25.0 @(10.3,-65.0,-46.7); LED body+flange: 21.4 @(29.9,-31.5,-36.7); epoxy meniscus: 21.1 @(29.9,-32.2,-35.3); leads/solder/wire exit: 21.0 @(29.9,-32.4,-34.0)
+  head_assembly/head_roll_mount | LED body+flange: 15.8 @(22.9,-30.4,-36.6); epoxy meniscus: 15.4 @(23.0,-31.2,-35.2); leads/solder/wire exit: 15.3 @(22.9,-31.4,-34.0)
+  head_assembly/board | LED body+flange: 20.1 @(30.5,-40.0,-36.7); epoxy meniscus: 20.1 @(30.5,-40.0,-36.3); leads/solder/wire exit: 20.1 @(30.5,-40.0,-33.9)
+  head_assembly/wj-wk00-0124bottomcase_45 | LED body+flange: 32.2 @(19.8,-9.2,-36.7); epoxy meniscus: 31.7 @(18.0,-9.2,-35.3); leads/solder/wire exit: 27.6 @(10.3,-12.4,-31.8)
+  head_assembly/passive_palonier | LED body+flange: 31.3 @(2.6,-9.6,-36.9); epoxy meniscus: 31.3 @(2.6,-9.6,-35.4); leads/solder/wire exit: 31.3 @(2.6,-9.6,-34.8)
+  free length r<3.0: first obstacle behind z -56.1 at z = 125.7
+  free length r<6.0: first obstacle behind z -56.1 at z = 125.3
+  free length r<9.0: first obstacle behind z -56.1 at z = 92.7
+  free length r<12.5: first obstacle behind z -56.1 at z = -56.1
+  free length r<14.0: first obstacle behind z -56.1 at z = -56.1
+bbox head_assembly/head_bot_sheet [-19.3 -95.8 -55.9] [-16.4  95.8 137.8]
+bbox head_assembly/head [-19.3 -98.7 -59. ] [ 40.1  98.7 140.8]
+bbox head_assembly/head_roll_mount [ 22.9 -32.4 -39.1] [38.  32.4  1. ]
+bbox head_assembly/raspberrypizerow [ 27.9  31.8 -26.5] [32.1 63.  39.3]
+bbox head_assembly/roll_bearing [-16. -16.  82.] [16. 16. 89.]
+bbox head_assembly/sg90 [-13.3  28.6  91.5] [  6.3  61.5 123.6]
+bbox head_assembly/sg90 [-13.3 -61.5  91.5] [  6.3 -28.6 123.6]
+bbox head_assembly/board [ 30.5 -76.  -38.6] [ 32.1 -34.   -5.5]
+bbox head_assembly/wj-wk00-0123middlecase_56 [-10.1 -12.4 -24.6] [ 35.1  12.4 -10.7]
+bbox head_assembly/drive_palonier [-10.  -10.   -5.1] [10. 10. -0.]
+bbox head_assembly/wj-wk00-0124bottomcase_45 [-10.1 -12.4 -37.7] [ 35.1  12.4 -23.6]
+bbox head_assembly/wj-wk00-0122topcabinetcase_95 [-10.1 -12.4 -11.6] [35.1 12.4 -1.9]
+bbox head_assembly/passive_palonier [-10.  -10.  -36.9] [ 10.   10.  -33.8]
+bbox left_antenna_holder/antenna [-18.7  30.4 115.5] [127.4  69.9 119.3]
+bbox left_antenna_holder/left_antenna_holder [-19.3  53.4 111.3] [ 22.4  73.4 138.2]
+bbox right_antenna_holder/right_antenna_holder [-19.3 -73.4 111.3] [ 22.4 -53.4 138.2]
+bbox right_antenna_holder/antenna [-17.7 -69.6 115.5] [128.4 -30.2 119.3]

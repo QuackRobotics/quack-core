@@ -1,0 +1,4 @@
+neutral: {'sim head': 16.05, 'print head': 16.05, 'print head + bezels': 16.05}
+sim head             24843 nodes: min 16.05 mm at (np.float64(-7.5), np.float64(-15.0), np.float64(-50.0), np.float64(-9.0)) (neck_right_sheet); bezel min nan mm at (np.float64(-15.0), np.float64(-15.0), np.float64(-50.0), np.float64(-9.0)); nodes<5.73: 0
+print head           24843 nodes: min 16.05 mm at (np.float64(-7.5), np.float64(-15.0), np.float64(-50.0), np.float64(-9.0)) (neck_right_sheet); bezel min nan mm at (np.float64(-15.0), np.float64(-15.0), np.float64(-50.0), np.float64(-9.0)); nodes<5.73: 0
+print head + bezels  24843 nodes: min 16.05 mm at (np.float64(-7.5), np.float64(-15.0), np.float64(-50.0), np.float64(-9.0)) (neck_right_sheet); bezel min 53.45 mm at (np.float64(-10.0), np.float64(-15.0), np.float64(-20.0), np.float64(-9.0)); nodes<5.73: 0

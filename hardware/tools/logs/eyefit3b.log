@@ -1,0 +1,38 @@
+== eye y=+40
+  hole edge dir -180 deg: r_min 9.98
+  hole edge dir -150 deg: r_min 9.98
+  hole edge dir -120 deg: r_min 9.98
+  hole edge dir  -90 deg: r_min 9.99
+  hole edge dir  -60 deg: r_min 9.99
+  hole edge dir  -30 deg: r_min 10.00
+  hole edge dir   +0 deg: r_min 10.00
+  hole edge dir  +30 deg: r_min 10.00
+  hole edge dir  +60 deg: r_min 9.99
+  hole edge dir  +90 deg: r_min 9.99
+  hole edge dir +120 deg: r_min 9.98
+  hole edge dir +150 deg: r_min 9.98
+  r<6.0: first obstacle z 125.3 (head_assembly/head, x 7.2 y 44.5)
+  r<9.0: first obstacle z 92.7 (head_assembly/sg90, x 1.6 y 38.1)
+  r<12.0: first obstacle z 91.7 (head_assembly/sg90, x 0.8 y 34.5)
+  r<14.0: first obstacle z 91.5 (head_assembly/sg90, x 5.1 y 51.3)
+  r<15.0: first obstacle z 91.5 (head_assembly/sg90, x 5.1 y 51.3)
+  r<17.0: first obstacle z -38.4 (head_assembly/head_roll_mount, x 23.9 y 29.9)
+== eye y=-40
+  hole edge dir -180 deg: r_min 12.48
+  hole edge dir -150 deg: r_min 12.48
+  hole edge dir -120 deg: r_min 12.48
+  hole edge dir  -90 deg: r_min 12.49
+  hole edge dir  -60 deg: r_min 12.49
+  hole edge dir  -30 deg: r_min 12.50
+  hole edge dir   +0 deg: r_min 12.50
+  hole edge dir  +30 deg: r_min 12.50
+  hole edge dir  +60 deg: r_min 12.49
+  hole edge dir  +90 deg: r_min 12.49
+  hole edge dir +120 deg: r_min 12.48
+  hole edge dir +150 deg: r_min 12.48
+  r<6.0: first obstacle z 125.3 (head_assembly/head, x 12.3 y -44.5)
+  r<9.0: first obstacle z 92.7 (head_assembly/sg90, x 1.6 y -37.8)
+  r<12.0: first obstacle z 91.7 (head_assembly/sg90, x 0.8 y -34.5)
+  r<14.0: first obstacle z 91.5 (head_assembly/sg90, x 5.1 y -51.3)
+  r<15.0: first obstacle z 91.5 (head_assembly/sg90, x 5.1 y -51.3)
+  r<17.0: first obstacle z -38.4 (head_assembly/head_roll_mount, x 23.9 y -29.9)
