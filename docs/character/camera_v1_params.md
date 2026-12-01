@@ -37,8 +37,8 @@ leads". The head leads instead, and the eyes only blink (on/off). No colour or a
 | `anticipation_counter_yaw_frac` | 0.2 | of turn size | small opposite yaw before the turn |
 | `anticipation_ms` | 150 | ms | counter-yaw hold |
 | `anticipation_counter_yaw_max_deg` | 6 | deg | cap on the counter-yaw; 0.2 x a 48 deg turn would be ~9.6 deg and read as a flinch (Chief approved 02:16) |
-| `notice_turn_max_deg` | 22 | deg | cap on the B1 head turn toward motion, 2 deg inside Atlas's +/-24 deg yaw overlay cap (15% of +/-160, around the held pose); beyond it, eye gaze lead + antenna perk + beak click (Chief approved 02:28) |
-| `notice_gaze_lead_max_deg` | 15 | deg | eye gaze may lead up to this far beyond the head yaw on a notice turn (Chief approved 02:28) |
+| `notice_turn_max_deg` | 22 | deg | cap on the B1 head turn toward motion; a character cap inside the head_yaw HAL cap 48 deg (0.8377 rad) = 15% of the full +/-160 deg span, robot.xml L183, ruled by Chief 14:12; beyond it, antenna perk + beak click (eye gaze lead is v1.1 only) (Chief approved 02:28) |
+| `notice_gaze_lead_max_deg` | 15 | deg | v1.1 only (v1 eyes are plain on/off LEDs, no gaze): eye gaze may lead up to this far beyond the head yaw on a notice turn (Chief approved 02:28) |
 | `antenna_perk_frac` | 1.0 | of antenna cap | both antennas up |
 | `notice_sound_id` | `beak_click` | id | <= 500 ms, 16 kHz Opus, on SD |
 

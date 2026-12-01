@@ -14,8 +14,10 @@ Sketch: `design/scoping/shoulder_projector_sketch.svg` (script `sketch_shoulder_
 - Clear of neck sheets (z ±23) and shell edge (z ±55). Under the head disc (head 371–430, ±99).
 - Head-roll ±30° clearance (bbox estimate): head underside at z 45 drops to ~351 → ~33 mm over the projector top
   (318). Verify in 3D mirror with neck/head pitch combos.
-- Occlusion: neck_pitch forward ≳ ~28° brings the head shell in front of the beam (bbox estimate). Rule:
-  `proj_max_neck_pitch_deg` ≈ 25 while projecting.
+- ~~Occlusion: neck_pitch forward ≳ ~28° brings the head shell in front of the beam (bbox estimate). Rule:
+  `proj_max_neck_pitch_deg` ≈ 25 while projecting.~~ Withdrawn 2026-11-24: in b23317a positive neck_pitch moves
+  the head away from the beam. The beam-side limit is head_pitch ≥ −35° (nose down) at neck 0, tighter as neck goes
+  negative (Atlas).
 - Rejected: back (beam useless, USB/switch there); chest centre (reads "heart light", cute-for-cute's-sake; adds +x
   CoM).
 - Side (left/right) = Atlas's call on lateral CoM; character works either way.
@@ -32,8 +34,8 @@ Sketch: `design/scoping/shoulder_projector_sketch.svg` (script `sketch_shoulder_
 - Camera: tube lens is behind and below the camera; CM3 lower FOV edge 5.5° below horizontal forward → tube never in
   frame.
 - Beam vs head/beak: upper cone edge at head front (x 101) ≤ ~334 mm even at −2° (lean back) with a 20° half-cone
-  → ≥37 mm under head shell. Beak below the shell is not in my bbox → mirror check. Occlusion rule
-  proj_max_neck_pitch_deg ≈ 25 stands.
+  → ≥37 mm under head shell. Beak below the shell is not in my bbox → mirror check. ~~Occlusion rule
+  proj_max_neck_pitch_deg ≈ 25 stands.~~ Withdrawn: see the head_pitch ≥ −35° rule above.
 - Ø8 head hole: delete from the print (param proj_hole_enabled=false); don't plug, don't keep as a feature.
 - v1 on/off only: light_the_path "dims" → switches off; all three behaviours work on/off.
 
@@ -58,7 +60,8 @@ A 4 mm clearance table from Woz's holster CAD will replace this box later.
 Sign convention of the pitch limits to be confirmed against Atlas's HAL before any choreography is keyed.
 
 Params (no hardcoded limits): proj_box_neck_pitch_min_deg, proj_box_head_pitch_min_deg, proj_box_head_roll_abs_deg.
-The occlusion rule proj_max_neck_pitch_deg stays as a separate, beam-side limit.
+~~The occlusion rule proj_max_neck_pitch_deg stays as a separate, beam-side limit.~~ Withdrawn 2026-11-24: the
+beam-side limit is head_pitch ≥ −35° at neck 0 (Atlas, b23317a).
 
 Behaviour fit:
 

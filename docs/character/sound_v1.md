@@ -52,6 +52,9 @@ Times are measured from the trigger event. "Nod" is a head-pitch offset from the
 (`head_offset_reference`), gated on `gait.head_overlay_allowed`; if the gate is false the nod is skipped and the sound
 still plays.
 
+Walking: the walking overlay is 0 on head_roll, head_yaw, neck_pitch and head_pitch (Chief, 2026-12-01). L2's roll
+-4 and the B3/L3 shrugs are hold-only: they run only while standing, with `gait.head_overlay_allowed` true.
+
 | id | Length | Trigger | Choreography (all parameters) |
 |---|---|---|---|
 | `beak_click` | 40 ms | B1 notice | antenna perk starts at 0; click at `click_offset_ms` 80 (perk peak); nod down `click_nod_deg` 2 over `click_nod_ms` 80, then back |
@@ -70,13 +73,14 @@ Worst case burst (B1 click + quack + B2 happy back to back): 40 + 250 + 300 ms =
 Inputs: Page's mic API, `level` (RMS dBFS) and `sound_heard` events with `self_generated`. Events with `self_generated`
 true never trigger anything. One microphone gives loudness but no direction, so no behaviour here turns the head
 "toward" a sound from audio alone; the camera supplies the direction. All head offsets are inside Atlas's cap and the 22
-deg `notice_turn_max_deg` (head_yaw cap 48 deg (0.8377 rad) = 15% of the full +/-160 deg span, robot.xml L183, ruled by Chief 14:12), and gated on `gait.head_overlay_allowed`.
+deg `notice_turn_max_deg` (head_yaw cap 48 deg (0.8377 rad) = 15% of the full +/-160 deg span, robot.xml L183, ruled by
+Chief 14:12), and gated on `gait.head_overlay_allowed`.
 
 | id | Trigger | Choreography (all parameters) |
 |---|---|---|
-| L1 `startle` | `sound_heard` with peak >= noise floor + `startle_margin_db` 25 | at 0: antennas full perk, eye ring to `eye_wide` (brightness +30%, pupils dilated); `head_pitch` +3 (`startle_lift_deg` 3; positive head_pitch raises the nose, axis trunk -y, Atlas 02:29; cap 13.5 deg (0.2356 rad) = 15% of the full +/-45 deg span, robot.xml L179) over `startle_lift_ms` 60 (freeze-and-lift); hold `startle_hold_ms` 400; no sound; cooldown `startle_cooldown_s` 5; then L3 |
-| L2 `listening` | sound present for >= `listen_min_ms` 300 with level >= noise floor + `listen_margin_db` 10 | eye state `listening` (slow brightness breathing, period `listen_breath_ms` 1200, gaze up `listen_gaze_up_frac` 0.3); head roll `head_roll_cock_deg` -4 to put the mic side up (an ear cock; head_roll cap 9 deg (0.1570 rad) = 15% of the full +/-30 deg span, robot.xml L192; -4 raises +y, the duck's left/mic side: axis trunk -x at zero pose, turns with the head so valid at any head_yaw, Atlas 02:29 from upstream MJCF; real servo direction verified by Atlas's 2 deg first-power-on nudge, HAL flips if needed), over `listen_cock_ms` 250; eye `listening` gaze tilt and the mic-side antenna `listen_antenna_mic_side_extra` +0.2 above the other carry the rest of the ear lift; antennas lift 0.3; release `listen_release_ms` 500 after the level drops |
-| L3 `look_for_sound` | end of L1 hold, or end of L2 | if B1 sees motion within `look_window_ms` 1000: normal B1 turn (<= 22 deg, eye gaze lead up to 15 deg). Otherwise a scan: yaw to -`look_scan_deg` 20, then +20, `look_scan_leg_ms` 400 each, then back to the reference pose. A face found hands over to B2 (with `happy`). Nothing found ends with a small shrug (0.3 of the roll cap), no sad sound |
+| L1 `startle` | `sound_heard` with peak >= noise floor + `startle_margin_db` 25 | at 0: antennas full perk, eyes stay on and blink once (v1 plain on/off LEDs; `eye_wide`, brightness +30% and pupils dilated, is v1.1 only); `head_pitch` +3 (`startle_lift_deg` 3; positive head_pitch raises the nose, axis trunk -y, Atlas 02:29; cap 13.5 deg (0.2356 rad) = 15% of the full +/-45 deg span, robot.xml L179) over `startle_lift_ms` 60 (freeze-and-lift); hold `startle_hold_ms` 400; no sound; cooldown `startle_cooldown_s` 5; then L3 |
+| L2 `listening` | sound present for >= `listen_min_ms` 300 with level >= noise floor + `listen_margin_db` 10 | eyes on with a slower blink cadence (v1 plain on/off LEDs; the `listening` eye state, slow brightness breathing, period `listen_breath_ms` 1200, gaze up `listen_gaze_up_frac` 0.3, is v1.1 only); head roll `head_roll_cock_deg` -4 to put the mic side up (an ear cock; head_roll cap 9 deg (0.1570 rad) = 15% of the full +/-30 deg span, robot.xml L192; -4 raises +y, the duck's left/mic side: axis trunk -x at zero pose, turns with the head so valid at any head_yaw, Atlas 02:29 from upstream MJCF; real servo direction verified by Atlas's 2 deg first-power-on nudge, HAL flips if needed), over `listen_cock_ms` 250; the mic-side antenna `listen_antenna_mic_side_extra` +0.2 above the other carries the rest of the ear lift (v1.1 adds the eye `listening` gaze tilt); antennas lift 0.3; release `listen_release_ms` 500 after the level drops |
+| L3 `look_for_sound` | end of L1 hold, or end of L2 | if B1 sees motion within `look_window_ms` 1000: normal B1 turn (<= 22 deg; eye gaze lead is v1.1 only). Otherwise a scan: yaw to -`look_scan_deg` 20, then +20, `look_scan_leg_ms` 400 each, then back to the reference pose. A face found hands over to B2 (with `happy`). Nothing found ends with a small shrug (0.3 of the roll cap), no sad sound |
 
 If Woz adds a second mic (two I2S MEMS mics can share one data line as left/right channels), Page can add a `direction`
 field and L3 becomes a direct turn toward the sound, still <= 22 deg.
